@@ -1,0 +1,19 @@
+# For details & more options, see documentation/AppManifests.md in firmware repo
+
+App(
+    appid="keyboard_input",
+    name="Keyboard Hold",
+    fap_icon="KI_Icon.png",
+    fap_icon_assets="images",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="keyboard_input_app",
+    stack_size=2 * 1024,
+    fap_category="USB",
+    # Optional values
+    fap_version="1.0",
+    fap_description="Hold USB HID keyboard keys/modifiers down persistently, toggled from a list",
+    fap_author="Custom",
+    requires=[
+        "gui",
+    ],
+)
